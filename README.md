@@ -7,6 +7,7 @@ and screenshots.
 
 | Project | Description | Link |
 |---------|-------------|------|
+| CompactLogix Parking Garage Counter with HMI | Studio 5000 car counter using CTU/CTD on a shared counter with DN-bit and LES/MOV limits, plus a FactoryTalk View HMI with an animated barrier gate, live car count, and enter/exit/full indicators, tested on a physical lab station | [View](compactlogix-parking-garage-counter-hmi/) |
 | CompactLogix Traffic Light Controller | Studio 5000 two-direction traffic light with four chained TON timers, a one-shot/XOR direction toggle, and a proximity sensor that uses EQU/GRT compares to switch to amber early, tested on a physical lab station | [View](compactlogix-traffic-light-controller/) |
 | CompactLogix Conveyor Start/Stop with Auto Shutoff | Studio 5000 conveyor control with a one-button start/stop toggle, a 10-second TON automatic shutoff, a two-timer flashing light, and run/stop pilot lights, tested on a physical lab station | [View](compactlogix-conveyor-auto-shutoff/) |
 | CompactLogix Garage Door State Machine | Studio 5000 state machine for a garage door with one-button up/down control, TON travel timers, state pilot lights, and proximity-sensor safety reversal, tested on a physical lab station | [View](compactlogix-garage-door-state-machine/) |
