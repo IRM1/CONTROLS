@@ -7,6 +7,7 @@ and screenshots.
 
 | Project | Description | Link |
 |---------|-------------|------|
+| CompactLogix Sequential Taillight Controller | Studio 5000 sequential taillights driven by an SQO sequencer stepping a [1, 3, 7, 0] pattern array every 2 seconds, with interlocked left/right sides and a proximity-sensor hazard mode that flashes the reds at 2 Hz, tested on a physical lab station | [View](compactlogix-sequential-taillights/) |
 | CompactLogix Parking Garage Counter with HMI | Studio 5000 car counter using CTU/CTD on a shared counter with DN-bit and LES/MOV limits, plus a FactoryTalk View HMI with an animated barrier gate, live car count, and enter/exit/full indicators, tested on a physical lab station | [View](compactlogix-parking-garage-counter-hmi/) |
 | CompactLogix Traffic Light Controller | Studio 5000 two-direction traffic light with four chained TON timers, a one-shot/XOR direction toggle, and a proximity sensor that uses EQU/GRT compares to switch to amber early, tested on a physical lab station | [View](compactlogix-traffic-light-controller/) |
 | CompactLogix Conveyor Start/Stop with Auto Shutoff | Studio 5000 conveyor control with a one-button start/stop toggle, a 10-second TON automatic shutoff, a two-timer flashing light, and run/stop pilot lights, tested on a physical lab station | [View](compactlogix-conveyor-auto-shutoff/) |
